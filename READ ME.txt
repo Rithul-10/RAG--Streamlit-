@@ -1,3 +1,0 @@
-This uses ollama's llama3
-Step1:Make sure llama3 is running (to run in bash: ollama run llama3)
-Step2:Run the steamlit interface with app.py(In bash: streamlit run app.py)
